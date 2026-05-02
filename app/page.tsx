@@ -1,69 +1,163 @@
-const likes = [
-  { label: "\uC790\uC5F0", emoji: "\uD83C\uDF3F" },
-  { label: "\uC5EC\uD589", emoji: "\u2708\uFE0F" },
-  { label: "\uB0AD\uB9CC", emoji: "\uD83E\uDEE7" },
-];
+const intro =
+  "맑은 하늘, 살랑이는 바람, 푸른 나무처럼 편안하고 산뜻한 하루가 최고얌~";
+
+const likes = ["자연", "여행 ✈️", "낭만"];
+
+const links = {
+  instagram: "https://www.instagram.com/ede._.75/",
+  melon: "https://www.melon.com/album/detail.htm?albumId=11100174",
+};
 
 export default function Home() {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#fffaf0] px-5 py-10 text-stone-800 sm:px-8 sm:py-14">
-      <section className="relative mx-auto flex min-h-[calc(100vh-5rem)] w-full max-w-4xl items-center justify-center">
-        <div className="absolute left-3 top-8 text-4xl opacity-60 sm:left-10 sm:text-5xl">
-          {"\uD83E\uDEE7"}
-        </div>
-        <div className="absolute right-2 top-24 text-2xl opacity-50 sm:right-16 sm:text-4xl">
-          {"\uD83E\uDEE7"}
-        </div>
-        <div className="absolute bottom-16 left-8 text-3xl opacity-45 sm:bottom-20 sm:left-20">
-          {"\uD83E\uDEE7"}
-        </div>
-        <div className="absolute bottom-8 right-8 text-5xl opacity-40 sm:right-24">
-          {"\uD83E\uDEE7"}
+    <main className="relative min-h-screen overflow-hidden bg-[#203424] px-4 py-8 text-[#233024] sm:px-6 sm:py-10 lg:px-10">
+      <div
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{
+          backgroundImage: "url('/forest-bg.jpg'), url('/forest-bg.webp')",
+        }}
+      />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_12%,rgba(247,241,211,0.42),transparent_30%),linear-gradient(115deg,rgba(7,31,16,0.78),rgba(34,74,43,0.4)_45%,rgba(8,22,12,0.84))]" />
+      <div className="absolute inset-x-0 top-0 h-44 bg-gradient-to-b from-[#f7f1d8]/20 to-transparent" />
+
+      <section className="relative mx-auto flex min-h-[calc(100vh-4rem)] w-full max-w-6xl items-center justify-center">
+        <div className="pointer-events-none absolute left-[8%] top-[12%] hidden h-32 w-px rotate-12 bg-[#e8efd8]/45 md:block" />
+        <div className="pointer-events-none absolute bottom-[12%] right-[8%] hidden h-24 w-24 rounded-full border border-[#e9f2d8]/35 md:block" />
+        <div className="pointer-events-none absolute right-[13%] top-[18%] hidden text-xs tracking-[0.6em] text-[#f7f2df]/60 md:block">
+          FOREST
         </div>
 
-        <div className="relative w-full rounded-[2.5rem] border border-emerald-100 bg-white/65 px-6 py-10 shadow-[0_24px_80px_rgba(21,128,61,0.14)] backdrop-blur-sm sm:rounded-[3rem] sm:px-10 sm:py-12">
-          <div className="absolute -right-5 -top-5 h-24 w-24 rounded-full bg-sky-100/70 blur-sm" />
-          <div className="absolute -bottom-6 -left-4 h-28 w-28 rounded-full bg-emerald-100/70 blur-sm" />
+        <article className="relative w-full max-w-[46rem] rounded-[1.15rem] border border-[#efe8cf] bg-[#fffdf4] px-5 py-7 shadow-[0_34px_100px_rgba(2,13,5,0.5)] sm:px-8 sm:py-9 lg:px-11 lg:py-10">
+          <div className="absolute -left-7 top-28 hidden h-14 w-14 rounded-full border border-[#6f8d5e]/50 sm:block" />
+          <div className="absolute -right-5 top-14 h-10 w-10 rounded-full border border-[#9ab184]/55" />
+          <div className="absolute bottom-28 right-9 h-px w-24 -rotate-12 bg-[#89a46f]/55" />
+          <div className="absolute left-6 top-6 h-2 w-2 rounded-full bg-[#6f8d5e]" />
+          <div className="absolute left-10 top-6 h-2 w-2 rounded-full bg-[#bed19e]" />
+          <div className="absolute left-14 top-6 h-2 w-2 rounded-full bg-[#e3c67b]" />
 
-          <div className="relative text-center [font-family:var(--font-geist-sans),ui-rounded,'Arial_Rounded_MT_Bold','Apple_SD_Gothic_Neo',sans-serif]">
-            <p className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-4 py-2 text-sm font-bold text-emerald-700 shadow-sm">
-              <span>{"\uBC14\uB78C\uCC98\uB7FC \uAC00\uBCCD\uAC8C"}</span>
-              <span>{"\uD83C\uDF31"}</span>
+          <header className="relative border-b border-[#dbe4c9] pb-6 text-center">
+            <p className="text-[0.64rem] font-medium uppercase tracking-[0.5em] text-[#70845e]">
+              SUNLIGHT ARCHIVE
             </p>
-
-            <h1 className="mt-6 text-5xl font-black text-emerald-950 sm:text-7xl">
-              {"\uC774\uB2E4\uC740"}
+            <h1 className="mt-4 text-6xl font-bold tracking-tight text-[#24472e] sm:text-7xl lg:text-8xl">
+              이다은
             </h1>
-
-            <p className="mx-auto mt-5 max-w-xl text-base font-semibold leading-8 text-stone-600 sm:text-lg">
-              {
-                "\uB9D1\uC740 \uD558\uB298, \uC0B4\uB791\uC774\uB294 \uBC14\uB78C, \uD478\uB978 \uB098\uBB34\uCC98\uB7FC \uD3B8\uC548\uD558\uACE0 \uC0B0\uB73B\uD55C \uD558\uB8E8\uB97C \uC88B\uC544\uD574\uC694."
-              }
+            <p className="mx-auto mt-5 max-w-[38rem] text-sm font-light leading-7 text-[#526b48] [line-break:strict] [overflow-wrap:normal] [word-break:keep-all] sm:text-base sm:leading-8">
+              {intro}
             </p>
+          </header>
 
-            <div className="mt-9 grid gap-4 sm:grid-cols-3">
-              {likes.map((item) => (
-                <div
-                  key={item.label}
-                  className="rounded-[2rem] border border-emerald-100 bg-[#fffffb]/90 px-5 py-6 shadow-[0_12px_30px_rgba(22,101,52,0.08)] transition hover:-translate-y-1 hover:shadow-[0_18px_38px_rgba(22,101,52,0.12)]"
-                >
-                  <p className="text-xs font-bold text-emerald-600">
-                    {"\uC88B\uC544\uD558\uB294 \uAC83"}
-                  </p>
-                  <p className="mt-3 text-2xl font-black text-stone-800">
-                    {item.label} <span>{item.emoji}</span>
-                  </p>
-                </div>
-              ))}
+          <div className="relative mt-7">
+            <div className="absolute -left-3 top-10 z-10 h-20 w-8 rounded-[50%] border border-[#87a86f] border-r-0" />
+            <div className="absolute -right-2 bottom-16 z-10 grid gap-1">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#5f7f4d]" />
+              <span className="h-1.5 w-1.5 rounded-full bg-[#9db785]" />
+              <span className="h-1.5 w-1.5 rounded-full bg-[#d6c177]" />
             </div>
 
-            <div className="mx-auto mt-9 max-w-md rounded-[2rem] border border-emerald-200 bg-emerald-50/90 px-6 py-5 shadow-inner">
-              <p className="text-3xl font-black text-emerald-700 sm:text-4xl">
-                {"\uC6A9\uAE30\uB97C \uAC00\uC9C0\uC790!"}
-              </p>
+            <div className="relative mx-auto aspect-[4/5] w-full max-w-[34rem] overflow-hidden rounded-[0.8rem] border border-[#d6dec2] bg-[#dfe8cf] shadow-[inset_0_0_0_10px_rgba(255,253,244,0.82)] sm:aspect-[5/6]">
+              <div
+                className="absolute inset-0 bg-cover bg-center"
+                style={{ backgroundImage: "url('/profile.jpg')" }}
+              />
+              <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(255,253,244,0.08),rgba(33,71,46,0.18))]" />
+              <div className="absolute bottom-4 left-4 rounded-full border border-[#fffdf4]/80 bg-[#fffdf4]/75 px-3 py-1 text-[0.65rem] tracking-[0.22em] text-[#38583b] backdrop-blur-sm">
+                DA EUN
+              </div>
             </div>
           </div>
-        </div>
+
+          <section className="mt-7 space-y-5 border-y border-[#dbe4c9] py-5">
+            <div className="grid gap-5 sm:grid-cols-2">
+              <div>
+                <p className="text-[0.62rem] uppercase tracking-[0.32em] text-[#8a9b70]">
+                  favorite
+                </p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  {likes.map((like) => (
+                    <span
+                      key={like}
+                      className="rounded-full border border-[#b9c9a1] px-3 py-1 text-xs text-[#405c3c]"
+                    >
+                      {like}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <p className="text-[0.62rem] uppercase tracking-[0.32em] text-[#8a9b70]">
+                  one word
+                </p>
+                <p className="mt-2 text-base font-medium leading-7 text-[#2e4a31] [word-break:keep-all]">
+                  용기를 가지자
+                </p>
+              </div>
+            </div>
+
+            <div className="grid gap-4 border-t border-[#dbe4c9] pt-5 sm:grid-cols-[8rem_1fr] sm:items-center">
+              <a
+                href={links.melon}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label='신인류의 "희망서" 앨범 멜론 페이지 열기'
+                className="group flex aspect-square w-32 items-center justify-center overflow-hidden rounded-[0.65rem] border border-[#cfdaba] bg-[#eef3e6] p-2 shadow-[0_10px_24px_rgba(48,77,49,0.12)]"
+              >
+                <span
+                  aria-hidden="true"
+                  className="h-full w-full bg-contain bg-center bg-no-repeat transition duration-500 group-hover:scale-[1.03]"
+                  style={{
+                    backgroundImage:
+                      "url('/album-cover.jpg'), url('/album-cover.png')",
+                  }}
+                />
+              </a>
+              <div>
+                <p className="text-[0.62rem] uppercase tracking-[0.32em] text-[#8a9b70]">
+                  추천 앨범
+                </p>
+                <p className="mt-2 text-sm font-light leading-6 text-[#334531] [word-break:keep-all]">
+                  신인류의 &quot;희망서&quot; 앨범
+                  <br />
+                  수록곡 전부 너무 좋아요
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <p className="text-[0.62rem] uppercase tracking-[0.32em] text-[#8a9b70]">
+                instagram
+              </p>
+              <p className="mt-2 text-sm font-light leading-6 text-[#334531]">
+                @ede._.75
+              </p>
+            </div>
+          </section>
+
+          <footer className="mt-6 flex flex-wrap items-center justify-between gap-3">
+            <p className="text-[0.62rem] uppercase tracking-[0.36em] text-[#8a9b70]">
+              links
+            </p>
+            <div className="flex gap-2">
+              <a
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full border border-[#7f9868] px-4 py-2 text-xs tracking-[0.16em] text-[#2f4d31] transition hover:bg-[#ecf2df]"
+              >
+                GitHub
+              </a>
+              <a
+                href={links.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full border border-[#7f9868] px-4 py-2 text-xs tracking-[0.16em] text-[#2f4d31] transition hover:bg-[#ecf2df]"
+              >
+                Instagram
+              </a>
+            </div>
+          </footer>
+        </article>
       </section>
     </main>
   );

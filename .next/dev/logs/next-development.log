@@ -1,3 +1,12 @@
 {"timestamp":"00:00:01.182","source":"Server","level":"WARN","message":"⚠ Turbopack's filesystem cache has been deleted because we previously detected an internal error in Turbopack. Builds or page loads may be slower as a result."}
 {"timestamp":"00:00:01.617","source":"Server","level":"LOG","message":""}
 {"timestamp":"00:09:04.141","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"53:37:22.767","source":"Server","level":"LOG","message":"✓ Compiled in 843ms"}
+{"timestamp":"53:43:12.451","source":"Server","level":"LOG","message":"✓ Compiled in 140ms"}
+{"timestamp":"53:50:11.566","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"54:00:35.406","source":"Server","level":"LOG","message":"✓ Compiled in 457ms"}
+{"timestamp":"54:10:19.425","source":"Server","level":"LOG","message":"✓ Compiled in 424ms"}
+{"timestamp":"54:11:46.668","source":"Server","level":"LOG","message":"✓ Compiled in 1151ms"}
+{"timestamp":"54:12:51.468","source":"Server","level":"LOG","message":"✓ Compiled in 365ms"}
+{"timestamp":"54:21:42.477","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"54:22:48.148","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
