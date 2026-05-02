@@ -1,0 +1,126 @@
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+⨯ unhandledRejection: Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+⨯ unhandledRejection:  Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Error: ENOENT: no such file or directory, scandir 'C:\Users\user\my-first-project\app'
+    at ignore-listed frames {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\user\\my-first-project\\app'
+}
+Persisting failed: Unable to commit operations
+
+Caused by:
+    지정된 파일을 찾을 수 없습니다. (os error 2)
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+
+thread '⚠ Turbopack's filesystem cache has been deleted because we previously detected an internal error in Turbopack. Builds or page loads may be slower as a result.
