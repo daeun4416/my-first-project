@@ -1,5 +1,90 @@
 {
-  "node": {},
+  "node": {
+    "609e5684e7156461f3b061add2bb5b08e2e06ad3d5": {
+      "workers": {
+        "app/admin/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/actions.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "deleteOrderAsAdmin",
+          "filename": "app/admin/actions.ts"
+        }
+      },
+      "filename": "app/admin/actions.ts",
+      "exportedName": "deleteOrderAsAdmin"
+    },
+    "4075891a9627d1b729e2c1ac081d30ac7f6712c15a": {
+      "workers": {
+        "app/admin/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/actions.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "verifyAdminMode",
+          "filename": "app/admin/actions.ts"
+        }
+      },
+      "filename": "app/admin/actions.ts",
+      "exportedName": "verifyAdminMode"
+    },
+    "40d0b077340bc4221e6417555ff7e332a067ed6f8f": {
+      "workers": {
+        "app/admin/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/actions.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "markServed",
+          "filename": "app/actions.ts"
+        },
+        "app/kitchen/page": {
+          "moduleId": "[project]/.next-internal/server/app/kitchen/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "markServed",
+          "filename": "app/actions.ts"
+        }
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "markServed"
+    },
+    "40fa93a73ce5f6da19bb9b8fea6717c7188bd30dea": {
+      "workers": {
+        "app/admin/reset/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/reset/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/admin/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "resetAllOrders",
+          "filename": "app/admin/actions.ts"
+        }
+      },
+      "filename": "app/admin/actions.ts",
+      "exportedName": "resetAllOrders"
+    },
+    "402ff8a66a8661fce6f516b4e6e752b7cf76e1f118": {
+      "workers": {
+        "app/kitchen/page": {
+          "moduleId": "[project]/.next-internal/server/app/kitchen/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "createOrder",
+          "filename": "app/actions.ts"
+        },
+        "app/pos/page": {
+          "moduleId": "[project]/.next-internal/server/app/pos/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "createOrder",
+          "filename": "app/actions.ts"
+        }
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "createOrder"
+    },
+    "40831a3222f2f4e7b97d47d6bdbbf77017a2ee1328": {
+      "workers": {
+        "app/kitchen/page": {
+          "moduleId": "[project]/.next-internal/server/app/kitchen/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "markCooked",
+          "filename": "app/actions.ts"
+        }
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "markCooked"
+    }
+  },
   "edge": {},
   "encryptionKey": "MGpvrcvRSt9qk+831J+lqHjnfFWoZKnwqd1FMfM+8BE="
 }

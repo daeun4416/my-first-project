@@ -1,12 +1,22 @@
-{"timestamp":"00:00:01.182","source":"Server","level":"WARN","message":"⚠ Turbopack's filesystem cache has been deleted because we previously detected an internal error in Turbopack. Builds or page loads may be slower as a result."}
-{"timestamp":"00:00:01.617","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:09:04.141","source":"Server","level":"LOG","message":"○ Compiling / ..."}
-{"timestamp":"53:37:22.767","source":"Server","level":"LOG","message":"✓ Compiled in 843ms"}
-{"timestamp":"53:43:12.451","source":"Server","level":"LOG","message":"✓ Compiled in 140ms"}
-{"timestamp":"53:50:11.566","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"54:00:35.406","source":"Server","level":"LOG","message":"✓ Compiled in 457ms"}
-{"timestamp":"54:10:19.425","source":"Server","level":"LOG","message":"✓ Compiled in 424ms"}
-{"timestamp":"54:11:46.668","source":"Server","level":"LOG","message":"✓ Compiled in 1151ms"}
-{"timestamp":"54:12:51.468","source":"Server","level":"LOG","message":"✓ Compiled in 365ms"}
-{"timestamp":"54:21:42.477","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"54:22:48.148","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:01.804","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:18.769","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:02:06.691","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:04:45.278","source":"Server","level":"LOG","message":"✓ Compiled in 1100ms"}
+{"timestamp":"01:02:16.910","source":"Server","level":"LOG","message":"✓ Compiled in 382ms"}
+{"timestamp":"01:02:49.589","source":"Server","level":"LOG","message":"✓ Compiled in 325ms"}
+{"timestamp":"01:03:09.471","source":"Server","level":"LOG","message":"✓ Compiled in 350ms"}
+{"timestamp":"01:03:18.010","source":"Server","level":"LOG","message":"✓ Compiled in 132ms"}
+{"timestamp":"01:03:22.991","source":"Server","level":"LOG","message":"✓ Compiled in 106ms"}
+{"timestamp":"01:03:29.574","source":"Server","level":"LOG","message":"✓ Compiled in 116ms"}
+{"timestamp":"01:03:35.148","source":"Server","level":"LOG","message":"✓ Compiled in 115ms"}
+{"timestamp":"01:07:02.583","source":"Server","level":"ERROR","message":"⨯ TypeError: fetch failed"}
+{"timestamp":"01:07:02.869","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"01:07:02.946","source":"Browser","level":"ERROR","message":"uncaughtError: TypeError: fetch failed"}
+{"timestamp":"01:07:02.977","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught TypeError: fetch failed\\u001b[39m\\n\\u001b[31m    at getOrders (app\\\\lib\\\\supabase.ts:44:20)\\n    at AdminPage (app\\\\admin\\\\page.tsx:7:18)\\u001b[39m\""}
+{"timestamp":"01:07:02.979","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught TypeError: fetch failed\u001b[39m\n\u001b[31m    at getOrders (app\\lib\\supabase.ts:44:20)\n    at AdminPage (app\\admin\\page.tsx:7:18)\u001b[39m"}
+{"timestamp":"01:07:05.761","source":"Server","level":"ERROR","message":"⨯ TypeError: fetch failed"}
+{"timestamp":"01:07:05.960","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"01:07:06.002","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught TypeError: fetch failed\\u001b[39m\\n\\u001b[31m    at getOrders (app\\\\lib\\\\supabase.ts:44:20)\\n    at AdminPage (app\\\\admin\\\\page.tsx:7:18)\\u001b[39m\""}
+{"timestamp":"01:07:06.003","source":"Browser","level":"ERROR","message":"\u001b[31mUncaught TypeError: fetch failed\u001b[39m\n\u001b[31m    at getOrders (app\\lib\\supabase.ts:44:20)\n    at AdminPage (app\\admin\\page.tsx:7:18)\u001b[39m"}
+{"timestamp":"01:07:06.003","source":"Browser","level":"ERROR","message":"uncaughtError: TypeError: fetch failed"}
+{"timestamp":"01:08:09.926","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
